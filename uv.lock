@@ -346,8 +346,8 @@ wheels = [
 ]
 
 [[package]]
-name = "netaudio"
-version = "0.2.5"
+name = "bdv-network-audio-controller"
+version = "0.0.11"
 source = { editable = "." }
 dependencies = [
     { name = "dbus-fast", version = "2.45.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10' and sys_platform == 'linux'" },

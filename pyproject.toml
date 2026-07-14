@@ -1,6 +1,6 @@
 [project]
-name = "netaudio"
-version = "0.2.5"
+name = "bdv-network-audio-controller"
+version = "0.0.11"
 description = "CLI for managing network audio devices"
 readme = "README.md"
 license = "Unlicense"
